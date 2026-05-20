@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة العنقاء الدوائية | لاستيراد الأدوية والمعدات الطبية</title>
+    
+    <!-- Google Fonts: Tajawal & Cairo for premium Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for high-quality professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Custom Configuration for Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#065077',       /* Deep Medical Blue */
+                            blueLight: '#0d71a5',  /* Bright Blue */
+                            red: '#AD1716',        /* Phoenix Red Accent */
+                            redHover: '#8b1211',   /* Darker Red */
+                            dark: '#0a192f',       /* Elegant Dark Background */
+                            light: '#f4f8fa'       /* Clean Light Background */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Tajawal', 'Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom inline Styles for Animations & Smooth Overlays -->
+    <style>
+        .phoenix-gradient {
+            background: linear-gradient(135deg, #065077 0%, #032a3f 100%);
+        }
+        .phoenix-overlay {
+            background: linear-gradient(to bottom, rgba(6, 80, 119, 0.85), rgba(10, 25, 47, 0.95));
+        }
+        .phoenix-card-shadow {
+            box-shadow: 0 10px 30px -15px rgba(6, 80, 119, 0.2);
+        }
+        .phoenix-card-shadow:hover {
+            box-shadow: 0 20px 40px -15px rgba(173, 23, 22, 0.3);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f4f8fa;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #065077;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #AD1716;
+        }
+    </style>
+</head>
+<body class="font-sans bg-brand-light text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-brand-blue text-white text-xs sm:text-sm py-2 px-4 border-b border-brand-blueLight/30 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6 space-x-reverse">
+                <a href="tel:0916311966" class="hover:text-brand-red transition-colors duration-300 flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-brand-red"></i>
+                    <span>0916311966</span>
+                </a>
+                <span class="text-gray-400">|</span>
+                <a href="tel:0916134816" class="hover:text-brand-red transition-colors duration-300 flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-brand-red"></i>
+                    <span>0916134816</span>
+                </a>
+                <span class="text-gray-400">|</span>
+                <a href="mailto:info@alankaa-dw.ly" class="hover:text-brand-red transition-colors duration-300 flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-brand-red"></i>
+                    <span class="ltr">info@alankaa-dw.ly</span>
+                </a>
+            </div>
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <span class="flex items-center gap-1">
+                    <i class="fa-solid fa-location-dot text-brand-red"></i>
+                    <span>جنزور - الشرقية، ليبيا</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 sm:h-24">
+                
+                <!-- Logo and Identity -->
+                  <a href="#home" class="flex items-center group">
+                    <div class="bg-brand-white px-4 py-2 rounded-xl border border-slate-800 shadow-md transition-all duration-300 hover:border-brand-red/50">
+                        <img src="logo.png" alt="شعار شركة العنقاء الدوائية" class="h-10 sm:h-12 w-auto object-contain">
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-8 space-x-reverse">
+                    <a href="#home" class="font-bold text-slate-700 hover:text-brand-blue relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-brand-red hover:after:w-full after:transition-all after:duration-300">الرئيسية</a>
+                    <a href="#about" class="font-bold text-slate-700 hover:text-brand-blue relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-brand-red hover:after:w-full after:transition-all after:duration-300">من نحن</a>
+                    <a href="#divisions" class="font-bold text-slate-700 hover:text-brand-blue relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-brand-red hover:after:w-full after:transition-all after:duration-300">أقسامنا</a>
+                    <a href="#why-us" class="font-bold text-slate-700 hover:text-brand-blue relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-brand-red hover:after:w-full after:transition-all after:duration-300">لماذا نحن</a>
+                    <a href="#contact" class="font-bold text-slate-700 hover:text-brand-blue relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-brand-red hover:after:w-full after:transition-all after:duration-300">اتصل بنا</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden lg:flex items-center">
+                    <a href="#contact" class="relative inline-flex items-center justify-center p-0.5 mb-2 mr-2 overflow-hidden text-sm font-bold text-white rounded-xl group bg-gradient-to-br from-brand-red to-brand-blue group-hover:from-brand-red group-hover:to-brand-blue hover:text-white focus:ring-4 focus:outline-none focus:ring-blue-300 shadow-lg shadow-brand-blue/20">
+                        <span class="relative px-6 py-3 transition-all duration-300 bg-brand-blue rounded-xl group-hover:bg-opacity-0">
+                           تواصل معنا الآن
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Mobile Navigation Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-600 hover:text-brand-blue hover:bg-slate-100 focus:outline-none transition-colors duration-300" aria-label="فتح القائمة">
+                    <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-100 absolute left-0 right-0 top-full shadow-xl transition-all duration-300 ease-in-out">
+            <div class="px-4 pt-4 pb-6 space-y-3">
+                <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-brand-blue/10 hover:text-brand-blue transition-all">الرئيسية</a>
+                <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-brand-blue/10 hover:text-brand-blue transition-all">من نحن</a>
+                <a href="#divisions" class="mobile-nav-link block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-brand-blue/10 hover:text-brand-blue transition-all">أقسامنا</a>
+                <a href="#why-us" class="mobile-nav-link block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-brand-blue/10 hover:text-brand-blue transition-all">لماذا نحن</a>
+                <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-brand-blue/10 hover:text-brand-blue transition-all">اتصل بنا</a>
+                <div class="pt-4 border-t border-slate-100">
+                    <a href="tel:0916311966" class="flex items-center gap-3 px-4 py-2 text-slate-600 hover:text-brand-red font-semibold">
+                        <i class="fa-solid fa-phone text-brand-red"></i>
+                        <span>0916311966</span>
+                    </a>
+                    <a href="tel:0916134816" class="flex items-center gap-3 px-4 py-2 text-slate-600 hover:text-brand-red font-semibold mt-1">
+                        <i class="fa-solid fa-phone text-brand-red"></i>
+                        <span>0916134816</span>
+                    </a>
+                    <a href="mailto:info@alankaa-dw.ly" class="flex items-center gap-3 px-4 py-2 text-slate-600 hover:text-brand-red font-semibold mt-1 ltr justify-end">
+                        <span class="rtl:text-right">info@alankaa-dw.ly</span>
+                        <i class="fa-solid fa-envelope text-brand-red"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Main Section -->
+    <section id="home" class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-brand-dark py-20">
+        <!-- Modern Tech background effects -->
+        <div class="absolute inset-0 z-0 opacity-15">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+        
+        <!-- Background organic shapes representing pharmacy/science -->
+        <div class="absolute top-1/4 right-10 w-72 h-72 bg-brand-blue/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-brand-red/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red font-bold text-sm tracking-wide">
+                        <i class="fa-solid fa-shield-halved animate-pulse"></i>
+                        الريادة والأمان في الأمن الدوائي
+                    </span>
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">
+                        شريككم الموثوق لاستيراد <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-red-400">الأدوية والمعدات</span> الطبية
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed">
+                        نحن في <span class="text-white font-bold">شركة العنقاء الدوائية</span> نوفر أحدث الحلول الطبية، ونستورد الأدوية والمستلزمات الطبية المتطورة ومستلزمات الأم والطفل من أرقى الشركات المصنعة عالمياً لضمان صحة وسلامة المجتمع الليبي.
+                    </p>
+                    
+                    <!-- Feature Tags -->
+                    <div class="flex flex-wrap gap-3 justify-center lg:justify-start pt-2">
+                        <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-slate-300 text-sm font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-square-check text-brand-red"></i> جودة معتمدة عالمياً
+                        </span>
+                        <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-slate-300 text-sm font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-truck-fast text-brand-red"></i> لوجستيات آمنة وسريعة
+                        </span>
+                        <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-slate-300 text-sm font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-user-doctor text-brand-red"></i> رعاية متكاملة للأم والطفل
+                        </span>
+                    </div>
+
+                    <!-- Hero Call to Actions -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-6">
+                        <a href="#about" class="bg-brand-red hover:bg-brand-redHover text-white px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 shadow-lg shadow-brand-red/30 flex items-center justify-center gap-2 group">
+                            <span>اكتشف هويتنا</span>
+                            <i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#contact" class="bg-transparent hover:bg-white/10 text-white border-2 border-white/20 hover:border-white px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>تواصل معنا الآن</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Elegant Graphics -->
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="relative w-72 h-72 sm:w-96 sm:h-96">
+                        <!-- Phoenix circular outline art (SVG) with pulsing medicine details -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-brand-blue to-brand-red rounded-full opacity-20 blur-2xl animate-pulse"></div>
+                        <div class="absolute inset-0 border-2 border-white/10 rounded-full animate-[spin_60s_linear_infinite]"></div>
+                        <div class="absolute inset-8 border border-dashed border-brand-red/30 rounded-full animate-[spin_30s_linear_infinite]"></div>
+                        
+                        <!-- Floating medical and mother-care icons with stylish glass cards -->
+                        <div class="absolute -top-4 -right-4 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-[bounce_5s_ease-in-out_infinite]">
+                            <div class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white text-lg">
+                                <i class="fa-solid fa-pills"></i>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] text-slate-400">استيراد بأمان</p>
+                                <p class="text-xs font-bold text-white">أدوية ومضادات متميزة</p>
+                            </div>
+                        </div>
+
+                        <div class="absolute top-1/2 -left-8 transform -translate-y-1/2 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-[bounce_6s_ease-in-out_infinite] delay-1000">
+                            <div class="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center text-white text-lg">
+                                <i class="fa-solid fa-baby-carriage"></i>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] text-slate-400">العناية المتكاملة</p>
+                                <p class="text-xs font-bold text-white">مستلزمات الأم والطفل</p>
+                            </div>
+                        </div>
+
+                        <div class="absolute -bottom-4 right-1/4 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-[bounce_7s_ease-in-out_infinite] delay-500">
+                            <div class="w-10 h-10 bg-emerald-500 rounded-lg flex items-center justify-center text-white text-lg">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] text-slate-400">أجهزة متطورة</p>
+                                <p class="text-xs font-bold text-white">معدات طبية متكاملة</p>
+                            </div>
+                        </div>
+
+                        <!-- Central Majestic Phoenix Seal/Emblem -->
+                        <div class="w-full h-full bg-slate-900/60 backdrop-blur-sm rounded-full border-4 border-brand-blue/40 flex items-center justify-center p-8 overflow-hidden">
+                            <div class="text-center">
+                                <!-- Use logo.png as central emblem -->
+                                <img src="logo.png" alt="AL-ANKAA logo" class="mx-auto w-28 h-28 sm:w-40 sm:h-40 object-contain animate-[pulse_3s_infinite]" />
+                                <p class="text-white font-extrabold text-2xl mt-4 tracking-widest">AL-ANKAA</p>
+                                <span class="text-brand-blueLight font-semibold text-xs tracking-widest block mt-1">PHARMACEUTICAL</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-brand-light/30 -skew-x-12 transform origin-top-right"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Section Left: Graphics & Stats -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="relative">
+                        <!-- Elegant abstract image frame -->
+                        <div class="absolute -top-4 -right-4 w-full h-full border-4 border-brand-red/20 rounded-2xl"></div>
+                        <div class="bg-gradient-to-br from-brand-blue to-brand-dark p-8 rounded-2xl text-white shadow-2xl relative z-10 space-y-6">
+                            <h3 class="text-2xl font-bold border-b border-white/10 pb-4 flex items-center gap-3">
+                                <i class="fa-solid fa-circle-info text-brand-red"></i>
+                                من نحن؟
+                            </h3>
+                            <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                                نحن شركة وطنية رائدة، تأسست برؤية طموحة لمواكبة التطورات العالمية في قطاع الرعاية الصحية. نعمل جاهدين على سد الاحتياجات المتزايدة في السوق الليبي للأدوية والمعدات الطبية من خلال توفير منتجات فائقة الجودة ومن مصادر معتمدة دولياً وخاضعة لأعلى معايير الرقابة الدوائية.
+                            </p>
+                            
+                            <div class="grid grid-cols-2 gap-4 pt-4">
+                                <div class="bg-white/5 p-4 rounded-xl border border-white/10 text-center">
+                                    <span class="block text-3xl font-extrabold text-brand-red">100%</span>
+                                    <span class="text-xs text-slate-400 mt-1 block">ضمان الجودة والرقابة</span>
+                                </div>
+                                <div class="bg-white/5 p-4 rounded-xl border border-white/10 text-center">
+                                    <span class="block text-3xl font-extrabold text-brand-blueLight">24/7</span>
+                                    <span class="text-xs text-slate-400 mt-1 block">تواصل وتوزيع مستمر</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section Right: Core Philosophy Tabs (Vision, Mission, Objectives) -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-brand-red font-bold text-sm tracking-wider block">تعرّف على فلسفتنا</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue">رؤيتنا، رسالتنا وأهدافنا الاستراتيجية</h2>
+                        <p class="text-slate-600">نلتزم في شركة العنقاء الدوائية بأعلى مستويات الجودة والموثوقية لنكون الاختيار الأول للقطاعات الطبية العامة والخاصة في ليبيا.</p>
+                    </div>
+
+                    <!-- Tabs Header -->
+                    <div class="flex border-b border-slate-200">
+                        <button onclick="switchTab('vision')" id="tab-btn-vision" class="tab-btn py-4 px-6 font-bold text-lg border-b-2 border-brand-red text-brand-red focus:outline-none transition-all duration-300 flex items-center gap-2">
+                            <i class="fa-solid fa-eye"></i>
+                            <span>رؤيتنا</span>
+                        </button>
+                        <button onclick="switchTab('mission')" id="tab-btn-mission" class="tab-btn py-4 px-6 font-bold text-lg border-b-2 border-transparent text-slate-500 hover:text-brand-blue focus:outline-none transition-all duration-300 flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye"></i>
+                            <span>رسالتنا</span>
+                        </button>
+                        <button onclick="switchTab('goals')" id="tab-btn-goals" class="tab-btn py-4 px-6 font-bold text-lg border-b-2 border-transparent text-slate-500 hover:text-brand-blue focus:outline-none transition-all duration-300 flex items-center gap-2">
+                            <i class="fa-solid fa-list-check"></i>
+                            <span>أهدافنا</span>
+                        </button>
+                    </div>
+
+                    <!-- Tabs Content Panel -->
+                    <div class="p-6 bg-brand-light rounded-2xl border border-slate-100 min-h-[220px] transition-all duration-500">
+                        
+                        <!-- Vision Tab -->
+                        <div id="tab-content-vision" class="tab-pane space-y-4">
+                            <h4 class="text-xl font-bold text-brand-blue flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-brand-red"></span>
+                                ريادة المستقبل الصحي في ليبيا
+                            </h4>
+                            <p class="text-slate-600 leading-relaxed text-base">
+                                أن نكون الاسم الأكثر ثقة وموثوقية في قطاع استيراد وتوزيع الأدوية والمستلزمات الطبية على مستوى الدولة الليبية، من خلال بناء شراكات استراتيجية طويلة المدى مع كبرى شركات الأدوية والمستلزمات الطبية العالمية لتقديم حلول علاجية مبتكرة وآمنة تسهم في تحسين جودة الحياة للمواطن.
+                            </p>
+                        </div>
+
+                        <!-- Mission Tab (Hidden initially) -->
+                        <div id="tab-content-mission" class="tab-pane hidden space-y-4">
+                            <h4 class="text-xl font-bold text-brand-blue flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-brand-red"></span>
+                                توفير الجودة وحماية الأرواح
+                            </h4>
+                            <p class="text-slate-600 leading-relaxed text-base">
+                                تلتزم شركة العنقاء الدوائية بتأمين وتوفير أحدث ما توصلت إليه الصناعات الدوائية والمعدات الطبية ومنتجات رعاية الأمومة والطفولة. نسعى لضمان وصول هذه المنتجات الحيوية لكافة ربوع ليبيا بأعلى معايير الكفاءة اللوجستية، واضعين سلامة المريض ورضى عملائنا في مقدمة أولوياتنا.
+                            </p>
+                        </div>
+
+                        <!-- Goals Tab (Hidden initially) -->
+                        <div id="tab-content-goals" class="tab-pane hidden space-y-4">
+                            <h4 class="text-xl font-bold text-brand-blue flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-brand-red"></span>
+                                غايات نسعى لتحقيقها
+                            </h4>
+                            <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-slate-600 text-sm sm:text-base">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-brand-red mt-1"></i>
+                                    <span>استيراد أدوية ومستلزمات معتمدة وفعّالة بنسبة 100%.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-brand-red mt-1"></i>
+                                    <span>سد الفجوات في سوق المعدات الطبية وتجهيز العيادات والمستشفيات.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-brand-red mt-1"></i>
+                                    <span>تقديم منتجات حيوية وآمنة للعناية بالمرأة الحامل والطفل الرضيع.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-brand-red mt-1"></i>
+                                    <span>بناء شبكة لوجستية وتوزيع تغطي كافة مدن ومحافظات البلاد.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Divisions / Services Section -->
+    <section id="divisions" class="py-24 bg-brand-light relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-brand-red font-bold text-sm tracking-wider uppercase">أقسامنا المتخصصة</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue">مجالات عملنا الأساسية</h2>
+                <p class="text-slate-600">نحن متميزون في تغطية الاحتياجات الطبية المتكاملة، ونستورد أفضل المنتجات ذات الجودة العالية لضمان الرعاية الشاملة.</p>
+            </div>
+
+            <!-- Grid Content of Divisions -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Division 1: Medicines Import -->
+                <div class="bg-white rounded-3xl border border-slate-100 p-8 phoenix-card-shadow transition-all duration-300 flex flex-col justify-between group">
+                    <div class="space-y-6">
+                        <div class="w-16 h-16 bg-brand-blue/10 text-brand-blue rounded-2xl flex items-center justify-center text-3xl group-hover:bg-brand-blue group-hover:text-white transition-all duration-500 shadow-sm">
+                            <i class="fa-solid fa-prescription-bottle-medical"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-brand-blue group-hover:text-brand-red transition-colors">استيراد الأدوية البشرية</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            نستورد مروحة واسعة من الأدوية الحيوية، المضادات الحيوية، أدوية الأمراض المزمنة، والمستحضرات الدوائية المتخصصة من كبرى المختبرات والمصانع المسجلة والمعتمدة عالمياً، مع الحفاظ على سلسلة التبريد والتخزين الآمن.
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-slate-100 mt-6 flex justify-between items-center text-xs font-semibold text-slate-400">
+                        <span>جودة علاجية مضمونة</span>
+                        <span class="text-brand-red flex items-center gap-1">المزيد <i class="fa-solid fa-chevron-left text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- Division 2: Medical Equipments -->
+                <div class="bg-white rounded-3xl border border-slate-100 p-8 phoenix-card-shadow transition-all duration-300 flex flex-col justify-between group">
+                    <div class="space-y-6">
+                        <div class="w-16 h-16 bg-brand-blue/10 text-brand-blue rounded-2xl flex items-center justify-center text-3xl group-hover:bg-brand-blue group-hover:text-white transition-all duration-500 shadow-sm">
+                            <i class="fa-solid fa-microscope"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-brand-blue group-hover:text-brand-red transition-colors">المعدات الطبية المتطورة</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            توفير الأجهزة والمعدات التشخيصية والعلاجية وأجهزة التوليد ومراقبة المؤشرات الحيوية، بالإضافة إلى مستلزمات غرف العمليات والعيادات والمستشفيات بأحدث التقنيات الطبية المطابقة للمواصفات الفنية المعتمدة.
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-slate-100 mt-6 flex justify-between items-center text-xs font-semibold text-slate-400">
+                        <span>أحدث التقنيات التشخيصية</span>
+                        <span class="text-brand-red flex items-center gap-1">المزيد <i class="fa-solid fa-chevron-left text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- Division 3: Mother & Child Care -->
+                <div class="bg-white rounded-3xl border border-slate-100 p-8 phoenix-card-shadow transition-all duration-300 flex flex-col justify-between group">
+                    <div class="space-y-6">
+                        <div class="w-16 h-16 bg-brand-blue/10 text-brand-blue rounded-2xl flex items-center justify-center text-3xl group-hover:bg-brand-blue group-hover:text-white transition-all duration-500 shadow-sm">
+                            <i class="fa-solid fa-baby"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-brand-blue group-hover:text-brand-red transition-colors">مستلزمات الأم والطفل</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            نقدم باقة متميزة من منتجات العناية بالمرأة الحامل والرضيع، الحليب العلاجي والمكملات الغذائية للأطفال، بالإضافة إلى مستلزمات النظافة الصحية والوقاية التي تضمن نمواً صحياً وسليماً للأطفال وراحة تامة للأمهات.
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-slate-100 mt-6 flex justify-between items-center text-xs font-semibold text-slate-400">
+                        <span>رعاية آمنة ومتكاملة</span>
+                        <span class="text-brand-red flex items-center gap-1">المزيد <i class="fa-solid fa-chevron-left text-[10px]"></i></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Al-Ankaa Section & Stats counter banner -->
+    <section id="why-us" class="py-24 bg-brand-dark text-white relative overflow-hidden">
+        <!-- Floating shapes -->
+        <div class="absolute top-1/2 left-0 w-80 h-80 bg-brand-red/10 rounded-full blur-3xl transform -translate-y-1/2"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Information content -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-brand-red font-bold text-sm tracking-wider block uppercase">معايير التميز</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">لماذا اختيار شركة العنقاء الدوائية يضمن نجاح شراكتكم؟</h2>
+                    <p class="text-slate-300">نحن لا نقوم فقط باستيراد المنتجات الطبية، بل نبني منظومة أمان دوائي متكاملة تعتمد على الجودة المطلقة والالتزام والسرعة.</p>
+                    
+                    <div class="space-y-4 pt-4">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xl text-brand-red flex-shrink-0">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold">التزام صارم بالمعايير الرقابية</h4>
+                                <p class="text-slate-400 text-sm mt-1">جميع أدويتنا ومعداتنا مرخصة بالكامل ومسجلة لدى وزارة الصحة الليبية ومطابقة لإرشادات منظمة الصحة العالمية.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xl text-brand-blueLight flex-shrink-0">
+                                <i class="fa-solid fa-temperature-arrow-down"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold">تخزين وسلسلة تبريد فائقة الحداثة</h4>
+                                <p class="text-slate-400 text-sm mt-1">مخازننا مجهزة بالكامل ومزودة بأنظمة متطورة لمراقبة درجات الحرارة والرطوبة لضمان سلامة الأدوية الحساسة.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xl text-brand-red flex-shrink-0">
+                                <i class="fa-solid fa-people-group"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold">فريق خبراء وصيادلة متخصص</h4>
+                                <p class="text-slate-400 text-sm mt-1">طاقم من الصيادلة والمهندسين الطبيين يشرفون على عمليات فحص الشحنات وصيانة وتشغيل المعدات الطبية بكفاءة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fast Statistics Cards / Accents on right -->
+                <div class="lg:col-span-6">
+                    <div class="grid grid-cols-2 gap-6">
+                        
+                        
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Contact info & address centered -->
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-brand-red font-bold text-sm tracking-wider block uppercase">تواصل مستمر</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue">يسعدنا تواصلكم وخدمتكم دائماً</h2>
+                <p class="text-slate-600">فريقنا جاهز للرد على كافة استفساراتكم المتعلقة بالطلبيات والاستيراد والتعاون التجاري على مدار الساعة.</p>
+            </div>
+
+            <!-- Balanced 3-Column Layout for Contact Info Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Phone Card -->
+                <div class="flex flex-col items-center text-center p-8 rounded-3xl bg-brand-light border border-slate-100 hover:border-brand-blue/20 hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-blue/10 text-brand-blue flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    <span class="text-xs text-slate-400 block font-semibold mb-2">اتصلوا بنا (الهاتف)</span>
+                    <div class="space-y-2">
+                        <a href="tel:0916311966" class="block text-slate-800 hover:text-brand-red text-lg font-bold transition-colors">0916311966</a>
+                        <a href="tel:0916134816" class="block text-slate-800 hover:text-brand-red text-lg font-bold transition-colors">0916134816</a>
+                    </div>
+                </div>
+
+                <!-- Email Card -->
+                <div class="flex flex-col items-center text-center p-8 rounded-3xl bg-brand-light border border-slate-100 hover:border-brand-blue/20 hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-red/10 text-brand-red flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <span class="text-xs text-slate-400 block font-semibold mb-2">راسلونا عبر البريد الإلكتروني</span>
+                    <a href="mailto:info@alankaa-dw.ly" class="text-slate-800 hover:text-brand-red text-lg font-bold transition-colors ltr block">info@alankaa-dw.ly</a>
+                </div>
+
+                <!-- Address Card -->
+                <div class="flex flex-col items-center text-center p-8 rounded-3xl bg-brand-light border border-slate-100 hover:border-brand-blue/20 hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <span class="text-xs text-slate-400 block font-semibold mb-2">المقر الرئيسي والعنوان</span>
+                    <p class="text-slate-800 text-lg font-bold">جنزور - الشرقية، ليبيا</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-brand-dark text-white pt-20 pb-10 relative overflow-hidden border-t-4 border-brand-red">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+                
+                <!-- Footer Identity Block -->
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <div class="w-12 h-12 bg-gradient-to-tr from-brand-white to-brand-white rounded-xl flex items-center justify-center text-white">
+                            <img src="logo.png" alt="العنقاء الدوائية" class="w-10 h-10 object-contain" />
+                        </div>
+                        <div>
+                            <span class="font-extrabold text-2xl text-white tracking-tight leading-tight block">العنقاء الدوائية</span>
+                            <span class="text-[10px] text-slate-400 font-semibold tracking-wider">لاستيراد الأدوية والمعدات الطبية</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        نعمل بشغف والتزام تام لتوفير أفضل معايير الأمن الدوائي والرعاية الطبية الشاملة في السوق الليبي بفضل شراكاتنا مع كبرى الشركات الرائدة عالمياً.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-brand-red hover:bg-white/10 transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-brand-red hover:bg-white/10 transition-all"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-brand-red hover:bg-white/10 transition-all"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-brand-red hover:bg-white/10 transition-all"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Quick Links -->
+                <div class="lg:col-span-3 space-y-6">
+                    <h4 class="text-lg font-bold text-white border-r-4 border-brand-red pr-3">روابط سريعة</h4>
+                    <ul class="space-y-3 text-slate-400 text-sm">
+                        <li><a href="#home" class="hover:text-brand-red transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-left text-[10px]"></i> الصفحة الرئيسية</a></li>
+                        <li><a href="#about" class="hover:text-brand-red transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-left text-[10px]"></i> عن الشركة ورؤيتها</a></li>
+                        <li><a href="#divisions" class="hover:text-brand-red transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-left text-[10px]"></i> الأقسام الطبية</a></li>
+                        <li><a href="#why-us" class="hover:text-brand-red transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-left text-[10px]"></i> معايير الجودة والعمل</a></li>
+                        <li><a href="#contact" class="hover:text-brand-red transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-left text-[10px]"></i> اتصل بنا وفروعنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Contacts Grid Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h4 class="text-lg font-bold text-white border-r-4 border-brand-red pr-3">معلومات التواصل المباشر</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-map-location text-brand-red mt-1 text-base"></i>
+                            <div>
+                                <span class="text-white font-semibold block">المقر والعنوان الرئيسي:</span>
+                                <span>جنزور - الشرقية، ليبيا</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone-flip text-brand-red mt-1 text-base"></i>
+                            <div>
+                                <span class="text-white font-semibold block">أرقام الهواتف الرسمية:</span>
+                                <div class="flex gap-4 mt-1">
+                                    <a href="tel:0916311966" class="hover:text-white transition-colors">0916311966</a>
+                                    <span>-</span>
+                                    <a href="tel:0916134816" class="hover:text-white transition-colors">0916134816</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope-open text-brand-red mt-1 text-base"></i>
+                            <div>
+                                <span class="text-white font-semibold block">البريد الإلكتروني للشركة:</span>
+                                <a href="mailto:info@alankaa-dw.ly" class="hover:text-white transition-colors ltr block mt-1">info@alankaa-dw.ly</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Footer Bottom Copy -->
+            <div class="pt-8 flex flex-col md:flex-row justify-between items-center text-slate-500 text-xs sm:text-sm">
+                <p class="text-center md:text-right">جميع الحقوق محفوظة © 2026 شركة العنقاء الدوائية.</p>
+                <p class="mt-2 md:mt-0 text-center md:text-left">صمم بكل فخر لتقديم أفضل رعاية وأمن دوائي.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Custom JS Functionality -->
+    <script>
+        // Toggle mobile drawer navigation menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile drawer upon click of any navigation link
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Toggle Vision, Mission and Goals Tabs
+        function switchTab(tabId) {
+            // Get all tab panes and hide them
+            const panes = document.querySelectorAll('.tab-pane');
+            panes.forEach(pane => {
+                pane.classList.add('hidden');
+            });
+
+            // Show active pane
+            document.getElementById(`tab-content-${tabId}`).classList.remove('hidden');
+
+            // Reset all tab button styles
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-brand-red', 'text-brand-red');
+                btn.classList.add('border-transparent', 'text-slate-500');
+            });
+
+            // Set active styles to selected button
+            const activeBtn = document.getElementById(`tab-btn-${tabId}`);
+            activeBtn.classList.add('border-brand-red', 'text-brand-red');
+            activeBtn.classList.remove('border-transparent', 'text-slate-500');
+        }
+
+        // Sticky Header color adjustment based on scroll action
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-1', 'shadow-lg');
+                header.classList.remove('shadow-md');
+            } else {
+                header.classList.remove('py-1', 'shadow-lg');
+                header.classList.add('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
